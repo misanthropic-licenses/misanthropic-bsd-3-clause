@@ -1,0 +1,68 @@
+--- comparison/original.txt
++++ EXAMPLE.txt
+@@ -1,11 +1,62 @@
++Misanthropic BSD 3-Clause
++Custom draft version 0.2
++Custom terms with exclusions. This differs from the BSD 3-Clause License.
++LicenseRef-Misanthropic-BSD-3-Clause-Draft-0.2
++
+ Copyright <YEAR> <COPYRIGHT HOLDER>
++Covered release and files: [release and files, specifying exclusions]
+ 
+-Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
++Redistribution and use in source and binary forms, with or without modification, are permitted only within the Scope below, provided that the following conditions are met:
+ 
+-1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
++1. Redistributions of source code must retain the above copyright notice, the identification of covered material, the entire Scope, this list of conditions and the following disclaimer.
+ 
+-2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
++2. Redistributions in binary form must reproduce the above copyright notice, the identification of covered material, the entire Scope, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+ 
+ 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+ 
++Scope
++
++"You" means each individual or single legal entity relying on this
++permission, assessed separately. "Covered Material" means the software identified above
++to the extent the holders can license it, including its protected
++portions in modified, compiled or combined copies.
++
++(a) This grant gives no rights to Anthropic, PBC (even if renamed),
++any entity it directly or indirectly controls, or any current employee
++of any of them, including for personal use. Control means the power
++to direct management alone through votes, board appointments or
++contract. You cannot rely on this grant for acts by such a party or
++when acting as its agent. Status is assessed at each act.
++Eligibility can return for future acts when employment or control ends.
++
++(b) Claude means any model in Anthropic's Claude family, including
++any version or renamed deployment, through any provider, intermediary
++or tool, regardless of data retention. This grant excludes acts by
++which You knowingly supply Covered Material to Claude for processing
++or knowingly cause or authorize Claude to read, index, analyze, change
++or otherwise process it, directly or through tools. It also excludes
++knowingly using Covered Material to train or evaluate Claude.
++Knowledge requires actual awareness both of the involvement of Claude
++and of the handling of Covered Material in that operation.
++
++(c) The same limit applies when You knowingly cause or authorize
++Claude to direct a test of Covered Material itself, run it as a target
++or invoke it as a tool, even if Claude receives no code or output.
++Merely loading an unchanged dependency in an ordinary build or test
++of other software is outside this limit, even if Claude starts the
++job, provided Claude neither targets that dependency nor receives
++or otherwise processes its contents under (b).
++
++(d) A subscription, customer relationship or unrelated use of Claude
++does not exclude anyone. These limits follow Covered Material, not
++independent code or results merely used with it. An excluded act does
++not cancel permissions for other acts, undo previously authorized acts
++or affect other recipients' permissions. No onward permission under
++this grant can exceed its scope.
++
++(e) For the excluded parties and acts only, the holders expressly
++reserve rights of reproduction and extraction for text and data mining
++to the extent permitted by law. Independent permissions and rights
++under applicable law, including exceptions, remain unaffected.
++
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
